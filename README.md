@@ -94,10 +94,11 @@ Evaluation reports avg@32 and pass@32 from 32 responses per problem. Scores and 
 If you find EAPO useful in your research, please cite our paper:
 
 ```bibtex
-@article{yeo2026eapo,
-  title   = {Surprising Success, Repeated Failure: Entropy-Guided Credit Assignment for Exploration in {LLM} Reasoning},
-  author  = {Yeo, Woongyeong and Kang, Minki and Lee, Chanuk and Park, Sangwoo and Baek, Jinheon and Hwang, Sung Ju},
-  journal = {arXiv preprint arXiv:2609.33781},
-  year    = {2026}
+@inproceedings{yeo2027eapo,
+  title     = {Surprising Success, Repeated Failure: Entropy-Guided Credit Assignment for Exploration in LLM Reasoning},
+  author    = {Yeo, Woongyeong and Kang, Minki and Lee, Chanuk and Park, Sangwoo and Baek, Jinheon and Hwang, Sung Ju},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  month     = {April},
+  year      = {2027}
 }
 ```
